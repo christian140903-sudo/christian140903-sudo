@@ -1,95 +1,78 @@
-# 2. AIT: CAM-LDS analysis scripts
+# AIT: the CAM-LDS analysis scripts, and what came after
 
-[← Back to overview](../README.md) · [What I delivered](./delivered/) · [Where my name appears](#where-my-name-appears) · [How to verify](#how-to-verify)
+[← All case studies](../README.md) · [Delivered files](./delivered/)
 
-**Status: accepted.** Three commits on `main` of AIT's repository (21 October 2026).
+For the repository that accompanies AIT's CAM-LDS paper I contributed three commits, merged in October 2026: a prompt
+script that follows the sampling described in the paper, a script that reproduces the numbers given in the README, and
+documentation notes. After this contribution, AIT invited me to join the team.
 
-## Who they are
+| | |
+|---|---|
+| **Organisation** | AIT Austrian Institute of Technology, Vienna |
+| **When** | October 2026 |
+| **Result** | Three commits, merged into `main` on 21 October 2026 |
 
-- **AIT**, in its own words: "The AIT Austrian Institute of Technology is Austria's largest research and technology
-  organisation with more than 1,600 employees working on the key infrastructure issues of the future."
-  ([ait.ac.at](https://www.ait.ac.at/en/))
-- **The repository**
-  [`ait-aecid/attack-manifestations-interpretation`](https://github.com/ait-aecid/attack-manifestations-interpretation):
-  "This repository contains scripts to process and analyze the Cyber Attack Manifestations - Log Data Set (CAM-LDS)
-  using LLMs." It accompanies the paper *CAM-LDS: Cyber Attack Manifestations for Automatic Interpretation of System Logs
-  and Security Alerts* by M. Landauer, W. Hotwagner, T. Boenke, F. Skopik and M. Wurzenberger (International Journal of
-  Information Security 25(5), 2026, [doi:10.1007/s10207-026-01318-x](https://doi.org/10.1007/s10207-026-01318-x)).
+## Why it matters
 
-## Summary
+AIT's paper *CAM-LDS: Cyber Attack Manifestations for Automatic Interpretation of System Logs and Security Alerts*
+(International Journal of Information Security, 2026,
+[doi:10.1007/s10207-026-01318-x](https://doi.org/10.1007/s10207-026-01318-x)) comes with a repository that "contains
+scripts to process and analyze the Cyber Attack Manifestations - Log Data Set (CAM-LDS) using LLMs"
+([repository](https://github.com/ait-aecid/attack-manifestations-interpretation)). The three commits add the
+resampling described in Sect. 5.1.2 of the paper as a script, and a script that reproduces the numbers in the README
+from the repository's own data.
 
-Three commits contributed to the repository and merged into `main` on 21 October 2026: a prompt script that samples
-the log lines again in every repetition, as Sect. 5.1.2 of the paper describes; a script that counts identical prompts
-per attack step and reproduces the numbers of the README's clarification of the paper's stability results; and README
-notes on data set versions and `attack_times.csv`.
+## What I contributed
 
-## What the commits address
+- `create_llm_prompt_resample.py` works like the existing prompt script and takes the same parameters, but draws a
+  new sample of log lines in every repetition, as Sect. 5.1.2 of the paper describes.
+- `count_identical_prompts.py` counts the distinct prompts of each attack step and reproduces the numbers given in the
+  README.
+- README notes on the versions of the data set and on `attack_times.csv`.
 
-The repository README contains this clarification by the maintainers, added on 20 October 2026 (section
-"Clarification regarding the stability results in our paper"):
-
-> The paper refers to generating prompts "with new random samples of log lines." However, log lines are sampled only
-> once per scenario variant and attack step, and reused whenever the same variant is selected. Consequently, the five
-> repetitions resulted in identical prompts for 89 of the 198 attack steps, while prompts varied for the remaining 109
-> steps.
-
-The first commit adds a script that samples the log lines again in every repetition; the second reproduces the counts
-in this clarification from the repository's data.
-
-## What I delivered
-
-Three commits, delivered to the maintainers on 20 October 2026. The files are in [`delivered/`](./delivered/), with an
-index in [`delivered/README.md`](./delivered/README.md).
-
-| Commit on `main` | Message | Content | Files in `delivered/` |
-|---|---|---|---|
-| [`a0a0bd9`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/a0a0bd9980e1a2b23ccec00bf6372607ee53c9e2) | Add prompt creation with new log samples per repetition | `create_llm_prompt_resample.py`: works like `create_llm_prompt.py` and takes the same parameters, but samples the log lines again in every repetition | [patch](./delivered/ait-cam-lds-resample/patches/0001-Add-prompt-creation-with-new-log-samples-per-repetit.patch), [script](./delivered/ait-cam-lds-resample/create_llm_prompt_resample.py) |
-| [`c839210`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/c8392102e23a94245b8f8173a08f3ffef47f895d) | Add script to count identical prompts per step | `count_identical_prompts.py`: counts identical prompts per step and reproduces the numbers of the clarification | [patch](./delivered/ait-cam-lds-resample/patches/0002-Add-script-to-count-identical-prompts-per-step.patch), [script](./delivered/ait-cam-lds-resample/count_identical_prompts.py) |
-| [`42bbd2c`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/42bbd2cf8409f64a1e6c8fc936c91725e8c558b2) | Add notes on data set versions and attack_times.csv to README | README notes | [patch](./delivered/ait-cam-lds-resample/patches/0003-Add-notes-on-data-set-versions-and-attack_times.csv-.patch) |
-
-All three commits are also in one git mailbox,
-[`cam-lds-resample.mbox`](./delivered/ait-cam-lds-resample/cam-lds-resample.mbox), with a
-[package README](./delivered/ait-cam-lds-resample/README.md) and the upstream
-[license](./delivered/ait-cam-lds-resample/LICENSE) (GPL-3.0).
+The three commits, as delivered on 20 October 2026, are in [`delivered/`](./delivered/).
 
 ## What changed
 
-`main` now contains `create_llm_prompt_resample.py` and `count_identical_prompts.py`, and the
-[README](https://github.com/ait-aecid/attack-manifestations-interpretation/blob/main/README.md) points users to them:
+AIT merged the three commits into `main` on 21 October 2026. The
+[README](https://github.com/ait-aecid/attack-manifestations-interpretation/blob/42bbd2cf8409f64a1e6c8fc936c91725e8c558b2/README.md)
+now points to both scripts:
 
 > To create prompts with new random samples of log lines in every repetition, as described in Sect. 5.1.2 of the paper,
 > use the following script instead.
 
 > The numbers in this clarification can be reproduced with the following script.
 
-## Where my name appears
+## What came after
 
-- **Commit history**, committed 2026-10-21:
-  [three commits authored under my GitHub account](https://github.com/ait-aecid/attack-manifestations-interpretation/commits?author=christian140903-sudo)
-  ([`a0a0bd9`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/a0a0bd9980e1a2b23ccec00bf6372607ee53c9e2),
-  [`c839210`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/c8392102e23a94245b8f8173a08f3ffef47f895d),
-  [`42bbd2c`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/42bbd2cf8409f64a1e6c8fc936c91725e8c558b2)).
-  The page shows "christian140903-sudo authored and landauermax committed"; the git author is "Christian Bucher".
-- The repository files themselves do not name me.
+After this contribution, AIT invited me to join the team. Since 1 December 2026 I have been working there part-time,
+on the DetectMate project.
 
-## Timeline
+## Where to see it
 
-| Date | Event |
-|---|---|
-| 2026-10-20 | Clarification of the stability results added to the README by the maintainers (`61af22b`). |
-| 2026-10-20 | Three commits delivered to the maintainers (author date 14:31 UTC); the same patch set published in this repository at 14:32 UTC (commit `dbad253`). |
-| 2026-10-21 | The three commits committed to `main` (06:56 UTC). |
+- [Commit history](https://github.com/ait-aecid/attack-manifestations-interpretation/commits?author=christian140903-sudo),
+  21 October 2026: three commits authored under my GitHub account (git author "Christian Bucher").
 
-## Status
+<details>
+<summary>Evidence: commits and how to verify</summary>
 
-**Accepted.** Three commits on `main`.
+| Commit on `main` | Message | Delivered file |
+|---|---|---|
+| [`a0a0bd9`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/a0a0bd9980e1a2b23ccec00bf6372607ee53c9e2) | Add prompt creation with new log samples per repetition | [patch 0001](./delivered/ait-cam-lds-resample/patches/0001-Add-prompt-creation-with-new-log-samples-per-repetit.patch), [script](./delivered/ait-cam-lds-resample/create_llm_prompt_resample.py) |
+| [`c839210`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/c8392102e23a94245b8f8173a08f3ffef47f895d) | Add script to count identical prompts per step | [patch 0002](./delivered/ait-cam-lds-resample/patches/0002-Add-script-to-count-identical-prompts-per-step.patch), [script](./delivered/ait-cam-lds-resample/count_identical_prompts.py) |
+| [`42bbd2c`](https://github.com/ait-aecid/attack-manifestations-interpretation/commit/42bbd2cf8409f64a1e6c8fc936c91725e8c558b2) | Add notes on data set versions and attack_times.csv to README | [patch 0003](./delivered/ait-cam-lds-resample/patches/0003-Add-notes-on-data-set-versions-and-attack_times.csv-.patch) |
 
-## How to verify
+All three commits are also in one git mailbox,
+[`cam-lds-resample.mbox`](./delivered/ait-cam-lds-resample/cam-lds-resample.mbox), with the upstream
+[license](./delivered/ait-cam-lds-resample/LICENSE) (GPL-3.0).
 
-1. **Commits:** the
-   [commit list](https://github.com/ait-aecid/attack-manifestations-interpretation/commits?author=christian140903-sudo)
+**Timeline:** 2026-10-20 commits delivered, based on upstream commit `54bd78e` · 2026-10-21 merged into `main`.
+
+**How to verify:**
+
+1. The [commit list](https://github.com/ait-aecid/attack-manifestations-interpretation/commits?author=christian140903-sudo)
    shows the three commits under "Commits on Oct 21, 2026".
-2. **The delivered patches are the commits on `main`.** Compare patch IDs:
+2. The delivered patches are the commits on `main`:
 
    ```bash
    git clone https://github.com/ait-aecid/attack-manifestations-interpretation && cd attack-manifestations-interpretation
@@ -98,14 +81,12 @@ All three commits are also in one git mailbox,
    ```
 
    Both loops print the same three patch IDs (`0c2366e2f06d…`, `de3f952de4a4…`, `6ddff294eb0d…`).
-3. **Author:** `git log -1 --format='%an | %ad' --date=iso a0a0bd9` prints `Christian Bucher | 2026-10-20 14:31:02 +0000`.
-4. **Scripts:** `git show a0a0bd9:create_llm_prompt_resample.py | cmp - /path/to/delivered/ait-cam-lds-resample/create_llm_prompt_resample.py`
+3. `git show a0a0bd9:create_llm_prompt_resample.py | cmp - /path/to/delivered/ait-cam-lds-resample/create_llm_prompt_resample.py`
    and `git show c839210:count_identical_prompts.py | cmp - /path/to/delivered/ait-cam-lds-resample/count_identical_prompts.py`
    report no difference.
-5. **README:** search the
-   [README on `main`](https://github.com/ait-aecid/attack-manifestations-interpretation/blob/main/README.md) for "can be
-   reproduced with the following script".
+
+</details>
 
 ---
 
-Last checked: 4 December 2026 (AIT's website: 3 November 2026) · [← Back to overview](../README.md)
+[← All case studies](../README.md) · [Profile](https://github.com/christian140903-sudo)

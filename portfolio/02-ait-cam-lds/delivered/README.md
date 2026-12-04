@@ -4,8 +4,7 @@
 
 **Delivered:** 20 October 2026, to the maintainers of
 [`ait-aecid/attack-manifestations-interpretation`](https://github.com/ait-aecid/attack-manifestations-interpretation),
-as three commits on top of upstream commit `54bd78e`. The same patch set was published in this repository the same day
-(commit `dbad253`).
+as three commits on top of upstream commit `54bd78e`.
 **Public today:** all three commits are on `main` (committed 21 October 2026).
 **This copy:** byte-identical to the patch set of 20 October 2026.
 
