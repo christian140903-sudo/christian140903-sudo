@@ -3,7 +3,7 @@
 [← Back to overview](../README.md) · [What I delivered](./delivered/) · [Where my name appears](#where-my-name-appears) · [How to verify](#how-to-verify)
 
 **Status: delivered.** Entry published (code and report); no public competition result for it yet (as of 3 November
-2026); the proposed patches have not been adopted in the organisers' public baseline (as of 21 November 2026).
+2026); the proposed patches have not been adopted in the organisers' public baseline (as of 4 December 2026).
 
 ## Who they are
 
@@ -12,8 +12,8 @@
   AI responses and the amount of evidence required for accurate prediction."
   ([competition page](https://aims.stanford.edu/competition); listed in the
   [NeurIPS 2026 competitions announcement](https://blog.neurips.cc/2026/07/28/neurips-2026-competitions-announced/))
-- **AIMS:** "We develop the theory, methods, and open infrastructure to make those measurements valid, reliable, and fit
-  for the decisions they inform." ([aims.stanford.edu](https://aims.stanford.edu/))
+- **AIMS:** "AI measurements increasingly shape research, deployment, and policy. We advance the theory and methods that
+  make those measurements valid, reliable, and fit for the decisions they inform." ([aims.stanford.edu](https://aims.stanford.edu/))
 
 ## Summary
 
@@ -44,7 +44,7 @@ into this portfolio; [`delivered/`](./delivered/) links to each part:
 ## What changed
 
 Nothing public yet. The organisers' [baseline repository](https://github.com/aims-foundations/paiec_baseline) has not
-changed since 15 October 2026 (as of 21 November 2026), and no competition result for this entry is public (as of
+changed since 15 October 2026 (as of 4 December 2026), and no competition result for this entry is public (as of
 3 November 2026).
 
 ## Where my name appears
@@ -63,7 +63,7 @@ page, in the license line and in `CITATION.cff`).
 ## Status
 
 **Delivered.** Entry published; no public result for it yet (as of 3 November 2026); patches not adopted publicly
-(as of 21 November 2026).
+(as of 4 December 2026).
 
 ## How to verify
 
@@ -76,4 +76,4 @@ page, in the license line and in `CITATION.cff`).
 
 ---
 
-Last checked: 21 November 2026 · [← Back to overview](../README.md)
+Last checked: 4 December 2026 · [← Back to overview](../README.md)

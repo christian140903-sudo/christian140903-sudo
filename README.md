@@ -36,6 +36,10 @@ Each entry links to its page in the portfolio, with the public record, the deliv
   the comment "Completed". The note is part of CSAF 2.1 Committee Specification 01, which the committee approved by
   ballot on 18 November and OASIS published on 19 November 2026.
   [Details](https://github.com/christian140903-sudo/christian140903-sudo/blob/main/portfolio/04-oasis-bsi-csaf/README.md)
+- **BSI csaf-validator-lib** (Secvisogram project): performance patches for two of its CSAF validation tests, 6.2.1
+  and 6.2.3 (indexed lookups instead of repeated searches), with unit tests. Four commits merged into `main` on
+  2 December 2026 and released in version 3.0.5.
+  [Details](https://github.com/christian140903-sudo/christian140903-sudo/blob/main/portfolio/04-oasis-bsi-csaf/README.md#part-2-csaf-validator-lib-november-and-december-2026)
 - **Space Telescope Science Institute (STScI) / MAST**: correction package for the POSS-I plate dates in the MAST plate
   list of the Digitized Sky Survey; about three quarters of the listed dates are one day early. Reported to the MAST
   helpdesk; adoption not publicly documented. A paper by other authors (arXiv:2611.02371, November 2026) also
@@ -65,8 +69,8 @@ releases from July 2026. No external users are documented for any of them yet.
 
 ## About
 
-Based in Vienna. I work full-time outside IT, in sales and advisory work, and before that in dispatching; explaining
-technical things to non-experts is my day job.
+Based in Vienna. I work full-time in sales and advisory work, and before that in dispatching; explaining technical
+things to non-experts is my day job.
 
 ## Contact
 

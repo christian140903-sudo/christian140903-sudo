@@ -64,4 +64,4 @@ Open the two documents linked above and search for "christian140903-sudo".
 
 ---
 
-Last checked: 21 November 2026 · [← Back to overview](../README.md)
+Last checked: 4 December 2026 · [← Back to overview](../README.md)

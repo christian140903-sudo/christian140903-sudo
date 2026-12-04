@@ -111,4 +111,4 @@ Related: [3. AIP](../03-aip-applause/README.md), another archive of photographic
 
 ---
 
-Last checked: 21 November 2026 · [← Back to overview](../README.md)
+Last checked: 4 December 2026 · [← Back to overview](../README.md)

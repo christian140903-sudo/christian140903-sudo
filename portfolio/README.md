@@ -1,6 +1,6 @@
 # Portfolio: what I found, delivered, and where I am credited
 
-Christian Bucher, Vienna · [GitHub profile](https://github.com/christian140903-sudo) · Last checked: 21 November 2026 (each detail page gives its own date)
+Christian Bucher, Vienna · [GitHub profile](https://github.com/christian140903-sudo) · Last checked: 4 December 2026 (each detail page gives its own date)
 
 This collection lists my contributions to public research data, code and standards: what I found, what I delivered to
 the people who maintain them, what changed, and where they name me. Every claim links to a public source; every
@@ -23,15 +23,16 @@ say "reported and fixed by Christian Bucher".
 
 ## At a glance
 
-- **7 contributions:** two to CIRCL, and one each to AIT, AIP, the OASIS CSAF Technical Committee with BSI, STScI/MAST
-  and the NeurIPS 2026 competition PAIEC. In addition, other projects' documentation refers to **2 of my tools**.
-- **10 commits accepted** into the maintainers' repositories: 7 in CIRCL's VulnTrain (4 released in 3.4.0, 3 in
-  3.5.0), 3 in AIT's CAM-LDS repository.
-- **17 public pages on which the institutions name me:** 12 at CIRCL, 2 at AIP, 3 at OASIS/BSI. Each one is linked
-  below. A page counts once, however often it names me (CIRCL's changelog names me in two entries); commits authored
-  under my GitHub account are counted in the line above, not here.
-- **Status:** accepted 3 (CIRCL twice, AIT) · acknowledged in errata 1 (AIP) · resolved, published in CS01 1
-  (OASIS/BSI) · delivered, no public response yet 2 (STScI/MAST, PAIEC).
+- **8 contributions:** two to CIRCL, two on CSAF (a review comment to the OASIS CSAF Technical Committee, and
+  performance patches for BSI's csaf-validator-lib), and one each to AIT, AIP, STScI/MAST and the NeurIPS 2026
+  competition PAIEC. In addition, other projects' documentation refers to **2 of my tools**.
+- **14 commits accepted** into the maintainers' repositories: 7 in CIRCL's VulnTrain (4 released in 3.4.0, 3 in
+  3.5.0), 3 in AIT's CAM-LDS repository, 4 in BSI's csaf-validator-lib (one pull request, released in 3.0.5).
+- **17 public pages on which the institutions name me:** 12 at CIRCL, 2 at AIP, 3 at OASIS/BSI (for the CSAF 2.1
+  review). Each one is linked below. A page counts once, however often it names me (CIRCL's changelog names me in two
+  entries); commits authored under my name are counted in the line above, not here.
+- **Status:** accepted 4 (CIRCL twice, AIT, BSI's csaf-validator-lib) · acknowledged in errata 1 (AIP) · resolved,
+  published in CS01 1 (OASIS/BSI) · delivered, no public response yet 2 (STScI/MAST, PAIEC).
 
 ## Contents
 
@@ -41,7 +42,9 @@ say "reported and fixed by Christian Bucher".
   - [1b. Vulnerability-FSTEC, November 2026](#1b-vulnerability-fstec-november-2026)
 - [2. AIT: CAM-LDS analysis scripts](#2-ait-cam-lds-analysis-scripts)
 - [3. AIP: APPLAUSE plate archive](#3-aip-applause-plate-archive)
-- [4. OASIS CSAF TC and BSI: CSAF 2.1 review](#4-oasis-csaf-tc-and-bsi-csaf-21-review)
+- [4. OASIS CSAF TC and BSI: CSAF 2.1 review and csaf-validator-lib](#4-oasis-csaf-tc-and-bsi-csaf-21-review-and-csaf-validator-lib)
+  - [4a. CSAF 2.1 review, October 2026](#4a-csaf-21-review-october-2026)
+  - [4b. csaf-validator-lib, November and December 2026](#4b-csaf-validator-lib-november-and-december-2026)
 - [5. STScI and MAST: POSS-I plate dates](#5-stsci-and-mast-poss-i-plate-dates)
 - [6. PAIEC 2026: competition entry](#6-paiec-2026-competition-entry)
 - [7. Tools cited by others](#7-tools-cited-by-others)
@@ -55,7 +58,8 @@ say "reported and fixed by Christian Bucher".
 | [1b](#1b-vulnerability-fstec-november-2026) | [CIRCL](https://www.circl.lu/mission/), Luxembourg | [VulnTrain](https://github.com/vulnerability-lookup/VulnTrain): dataset `CIRCL/Vulnerability-FSTEC` for the Russian VLAI severity classifier | CVSS v3 and v4 vectors were not read, so every row was labelled from CVSS 2.0 | [3 patches, 3 scripts, list of affected rows](./01-circl-vulntrain/delivered/README.md#2-november-2026-vulnerability-fstec-fix) | [Release notes 3.5.0](https://github.com/vulnerability-lookup/VulnTrain/blob/v3.5.0/CHANGELOG.md), [pull request #28](https://github.com/vulnerability-lookup/VulnTrain/pull/28), [dataset card](https://huggingface.co/datasets/CIRCL/Vulnerability-FSTEC), [model card](https://huggingface.co/CIRCL/vulnerability-severity-classification-russian-ruRoberta-large), [1 more](#1b-vulnerability-fstec-november-2026) | **Accepted:** 3 commits in VulnTrain 3.5.0 (November 2026) |
 | [2](#2-ait-cam-lds-analysis-scripts) | [AIT](https://www.ait.ac.at/en/), Vienna | [CAM-LDS analysis scripts](https://github.com/ait-aecid/attack-manifestations-interpretation) | Addressed an issue described in AIT's README: identical prompts in 89 of 198 attack steps | [3 commits](./02-ait-cam-lds/delivered/) | [Commit history](https://github.com/ait-aecid/attack-manifestations-interpretation/commits?author=christian140903-sudo) (GitHub account) | **Accepted:** 3 commits on `main` |
 | [3](#3-aip-applause-plate-archive) | [AIP](https://www.aip.de/en/), Potsdam | [APPLAUSE](https://www.plate-archive.org/) plate archive, DR3 and DR4 | Swapped site latitude and longitude columns for two plate archives | [Report to the maintainers](./03-aip-applause/delivered/) | Errata [DR4](https://www.plate-archive.org/metadata/applause_dr4/plate/), [DR3](https://www.plate-archive.org/metadata/applause_dr3/plate/) | **Acknowledged:** correction announced |
-| [4](#4-oasis-csaf-tc-and-bsi-csaf-21-review) | [OASIS](https://www.oasis-open.org/) [CSAF TC](https://www.oasis-open.org/tc-csaf/); [BSI](https://www.bsi.bund.de/EN/Home/home_node.html) | [CSAF](https://www.csaf.io/) 2.1, public review of CSD04 | Under the new date rule, a converter would replace the date in 12,765 of 40,882 published CSAF 2.0 documents, moving 2,041 of them into a later year folder | [Review comment, counting script](./04-oasis-bsi-csaf/delivered/) | [Issue #1724](https://github.com/oasis-tcs/csaf/issues/1724), [BSI reply](https://groups.oasis-open.org/discussion/csd04-6-1-66-9-1-18-converted-documents-can-change-their-year-folder-requirement-11-1), [comment resolution log](https://github.com/oasis-tcs/csaf/blob/74ec4239480ce5d83f9a56053ec4559b6d5b93a6/csaf_2.1/comment_resolution/log_from_csd04pr.md) | **Resolved, published in CS01:** marked "Completed" in the comment resolution log, issue closed as completed; the note is part of CSAF 2.1 CS01, published on 19 November 2026 |
+| [4a](#4a-csaf-21-review-october-2026) | [OASIS](https://www.oasis-open.org/) [CSAF TC](https://www.oasis-open.org/tc-csaf/); [BSI](https://www.bsi.bund.de/EN/Home/home_node.html) | [CSAF](https://www.csaf.io/) 2.1, public review of CSD04 | Under the new date rule, a converter would replace the date in 12,765 of 40,882 published CSAF 2.0 documents, moving 2,041 of them into a later year folder | [Review comment, counting script](./04-oasis-bsi-csaf/delivered/) | [Issue #1724](https://github.com/oasis-tcs/csaf/issues/1724), [BSI reply](https://groups.oasis-open.org/discussion/csd04-6-1-66-9-1-18-converted-documents-can-change-their-year-folder-requirement-11-1), [comment resolution log](https://github.com/oasis-tcs/csaf/blob/74ec4239480ce5d83f9a56053ec4559b6d5b93a6/csaf_2.1/comment_resolution/log_from_csd04pr.md) | **Resolved, published in CS01:** marked "Completed" in the comment resolution log, issue closed as completed; the note is part of CSAF 2.1 CS01, published on 19 November 2026 |
+| [4b](#4b-csaf-validator-lib-november-and-december-2026) | [BSI](https://www.bsi.bund.de/EN/Home/home_node.html), Secvisogram project | [csaf-validator-lib](https://github.com/secvisogram/csaf-validator-lib): validation library for CSAF documents | Tests 6.2.1 and 6.2.3 searched the same data again for every product | [Pull request #914, 4 commits](https://github.com/secvisogram/csaf-validator-lib/pull/914) | [Release notes 3.0.5](https://github.com/secvisogram/csaf-validator-lib/releases/tag/v3.0.5), [commits](https://github.com/secvisogram/csaf-validator-lib/commits?author=christian140903-sudoo) (GitHub account christian140903-sudoo) | **Accepted:** 4 commits in csaf-validator-lib 3.0.5 (December 2026) |
 | [5](#5-stsci-and-mast-poss-i-plate-dates) | [STScI](https://github.com/spacetelescope) / MAST, Baltimore | POSS-I plate list of the [Digitized Sky Survey](https://gsss.stsci.edu/SkySurveys/Surveys.htm) | About three quarters of the listed POSS-I dates are one day early; a paper by other authors ([arXiv:2611.02371](https://arxiv.org/abs/2611.02371)) also finds the dates one day early | [Correction package](./05-stsci-mast-poss1/delivered/) | Not credited publicly | **Delivered:** adoption not publicly documented |
 | [6](#6-paiec-2026-competition-entry) | [Stanford AIMS](https://aims.stanford.edu/) | [PAIEC](https://aims.stanford.edu/competition), a NeurIPS 2026 competition | The baseline loader sees 60 of 156 eligible graded benchmarks | [Code, report, 3 patches](./06-paiec-2026/delivered/) | Not credited publicly | **Delivered:** no public result yet |
 | [7](#7-tools-cited-by-others) | [agent-proven](https://github.com/MediaPlural/agent-proven), [ContextOS](https://github.com/contextosai/ContextOS) | Their documentation | — | [behaviorlock](https://github.com/christian140903-sudo/behaviorlock), [agent-invariants](https://github.com/christian140903-sudo/agent-invariants) | Links to my GitHub account | **Cited:** no usage documented |
@@ -178,7 +182,7 @@ further data release."
   - [Erratum in the DR3 plate-table documentation](https://www.plate-archive.org/metadata/applause_dr3/plate/), 10/2026
 - **Full details:** [`03-aip-applause/README.md`](./03-aip-applause/README.md)
 
-## 4. OASIS CSAF TC and BSI: CSAF 2.1 review
+## 4. OASIS CSAF TC and BSI: CSAF 2.1 review and csaf-validator-lib
 
 **Who they are.** "OASIS Open is an established non-profit organization where individuals, organizations and
 governments come together to solve some of the world’s biggest technical challenges through the development of open
@@ -187,7 +191,13 @@ code and open standards." ([oasis-open.org](https://www.oasis-open.org/)) Its
 Framework, which "is a language to exchange Security Advisories" ([csaf.io](https://www.csaf.io/)). The Federal Office
 for Information Security (BSI), in its own words: "The BSI's objective is to preventively promote information and
 cyber security to enable and advance the secure use of information and communication technology in society."
-([bsi.bund.de](https://www.bsi.bund.de/EN/Home/home_node.html), FAQ)
+([bsi.bund.de](https://www.bsi.bund.de/EN/Home/home_node.html), FAQ) The library csaf-validator-lib, from BSI's
+Secvisogram project, is titled "BSI CSAF Validator Lib" in its README: "This JavaScript library is intended to include
+logic that can be shared across application working with CSAF." ([README](https://github.com/secvisogram/csaf-validator-lib))
+Two contributions: [4a](#4a-csaf-21-review-october-2026) (October 2026) and
+[4b](#4b-csaf-validator-lib-november-and-december-2026) (November and December 2026).
+
+### 4a. CSAF 2.1 review, October 2026
 
 **What happened.** During the public review of CSAF 2.1 Committee Specification Draft 04, I posted a review comment on
 its new `initial_release_date` rule (clause 9.1.18, test 6.1.66), under which a converter from CSAF 2.0 replaces that
@@ -214,7 +224,28 @@ and [clause 9.1.18](https://docs.oasis-open.org/csaf/csaf/v2.1/cs01/csaf-v2.1-cs
   - [Reply by Thomas Schmidt (BSI) on the csaf-comment list](https://groups.oasis-open.org/discussion/csd04-6-1-66-9-1-18-converted-documents-can-change-their-year-folder-requirement-11-1), October 2026: "Dear Mr. Bucher, thank you for commenting on CSAF 2.1 CSD04. …"
   - [Comment resolution log of the CSD04 public review, at commit `74ec423`](https://github.com/oasis-tcs/csaf/blob/74ec4239480ce5d83f9a56053ec4559b6d5b93a6/csaf_2.1/comment_resolution/log_from_csd04pr.md), since 2026-11-07: "CB = Christian Bucher"; item 4 links to issue #1724 and is marked "Completed"
 - **Status:** resolved; the note is part of CSAF 2.1 CS01, approved on 18 November and published on 19 November 2026.
-- **Full details:** [`04-oasis-bsi-csaf/README.md`](./04-oasis-bsi-csaf/README.md)
+- **Full details:** [`04-oasis-bsi-csaf/README.md`, part 1](./04-oasis-bsi-csaf/README.md#part-1-csaf-21-review-october-2026)
+
+### 4b. csaf-validator-lib, November and December 2026
+
+**What happened.** In csaf-validator-lib, test 6.2.1 searched the document's references again for every product ID,
+and test 6.2.3 searched all scores of a vulnerability again for every affected product. On 26 November 2026 I opened
+[pull request #914](https://github.com/secvisogram/csaf-validator-lib/pull/914): indexed lookups for both tests, with
+unit tests. After review and approval, the maintainers merged its four commits into `main` on 2 December 2026 and
+released them in version 3.0.5 the same day ([npm](https://www.npmjs.com/package/@secvisogram/csaf-validator-lib/v/3.0.5)).
+
+- **What I delivered:** [pull request #914](https://github.com/secvisogram/csaf-validator-lib/pull/914), four commits:
+  unit tests for tests 6.2.1 and 6.2.3, indexed lookups in test 6.2.1 and in test 6.2.3 (CSAF 2.0 and 2.1), and a
+  rename after review.
+- **Where my name appears:**
+  - Commits authored under my name, merged 2026-12-02:
+    [`1f471e0`](https://github.com/secvisogram/csaf-validator-lib/commit/1f471e0edbcac5f60328a58c091ee8e60eb97f37),
+    [`c572963`](https://github.com/secvisogram/csaf-validator-lib/commit/c572963cff1392e3556faf3e52cc41f4f8858b02),
+    [`77cd784`](https://github.com/secvisogram/csaf-validator-lib/commit/77cd784ae06954f6adb37b20df5bf5d8877d2372),
+    [`84f6faf`](https://github.com/secvisogram/csaf-validator-lib/commit/84f6faf406a648f9af9d2581c7dee83a4415b5da)
+  - [Release notes of version 3.0.5](https://github.com/secvisogram/csaf-validator-lib/releases/tag/v3.0.5), 2026-12-02: the pull request is listed, and under "New Contributors" the account I opened it from, christian140903-sudoo
+- **Status:** merged into `main` on 2 December 2026 and released in version 3.0.5.
+- **Full details:** [`04-oasis-bsi-csaf/README.md`, part 2](./04-oasis-bsi-csaf/README.md#part-2-csaf-validator-lib-november-and-december-2026)
 
 ## 5. STScI and MAST: POSS-I plate dates
 
@@ -279,7 +310,7 @@ landscape review (since 22 October 2026). These are pointers in documentation, n
 
 - Each numbered folder belongs to one section of this page: a `README.md` with the details (who they are, what I found
   and delivered, what changed, verbatim quotes with links and dates, timeline, status, how to verify each statement;
-  folder 1 has one part per CIRCL contribution) and, in folders 1 to 6, a `delivered/` folder with the files as
+  folders 1 and 4 have one part per contribution) and, in folders 1 to 6, a `delivered/` folder with the files as
   delivered and an index. In folder 7 the tools themselves are the delivery.
 - Files in `delivered/` are copies of what was delivered or published. Each index says where a copy comes from and,
   where it differs from the original, how.

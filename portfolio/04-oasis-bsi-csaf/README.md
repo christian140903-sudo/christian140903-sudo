@@ -1,8 +1,8 @@
-# 4. OASIS CSAF TC and BSI: public review of CSAF 2.1 (CSD04)
+# 4. OASIS CSAF TC and BSI: public review of CSAF 2.1 (CSD04) and csaf-validator-lib
 
-[← Back to overview](../README.md) · [What I delivered](./delivered/) · [Where my name appears](#where-my-name-appears) · [How to verify](#how-to-verify)
+[← Back to overview](../README.md) · [Part 1: CSAF 2.1 review](#part-1-csaf-21-review-october-2026) · [Part 2: csaf-validator-lib](#part-2-csaf-validator-lib-november-and-december-2026) · [What I delivered](./delivered/)
 
-**Status: resolved, published in CSAF 2.1 CS01.** On 9 November 2026, the editors'
+**Status, part 1: resolved, published in CSAF 2.1 CS01.** On 9 November 2026, the editors'
 [pull request #1739](https://github.com/oasis-tcs/csaf/pull/1739), "Comment Resolution CSD04PR: #1724", was merged into
 the committee's editor revision, and the editor revision into `master`. It adds an informative note on the year-folder
 change in three places of the specification. At its meeting that day, the committee passed a motion to accept this and
@@ -10,6 +10,9 @@ other pull requests "as comment resolution to the respective issues"; its commen
 "Completed", and issue #1724 was closed as completed. The committee approved CSAF 2.1 Committee Specification 01 by
 Special Majority Vote (ballot closed 18 November 2026), and OASIS published it on 19 November 2026, with the note in
 6.1.66, 9.1.5 and 9.1.18.
+
+**Status, part 2: accepted.** Four commits (pull request #914) were merged into `main` of BSI's csaf-validator-lib on
+2 December 2026 and released in version 3.0.5 the same day.
 
 ## Who they are
 
@@ -24,8 +27,16 @@ Special Majority Vote (ballot closed 18 November 2026), and OASIS published it o
   technology in society." ([bsi.bund.de](https://www.bsi.bund.de/EN/Home/home_node.html), answer to "What are the
   functions of the BSI?") The reply to the comment
   came from Thomas Schmidt, whose signature reads "Subject Matter Expert" and "Federal Office for Information Security (BSI) Germany".
+- **csaf-validator-lib**, from BSI's Secvisogram project, is titled "BSI CSAF Validator Lib" in its README: "This
+  JavaScript library is intended to include logic that can be shared across application working with CSAF."
+  ([README](https://github.com/secvisogram/csaf-validator-lib)) The project's validator service "uses the csaf-validator-lib under the hood which is
+  included as an npm dependency" ([README](https://github.com/secvisogram/csaf-validator-service)).
 
-## Summary
+## Part 1: CSAF 2.1 review, October 2026
+
+[What I delivered](./delivered/README.md#1-october-2026-review-comment-and-counting-script) · [Where my name appears](#where-my-name-appears) · [How to verify](#how-to-verify)
+
+### Summary
 
 Public review comment on the committee's comment list `csaf-comment`: under the new `initial_release_date` rule of
 CSAF 2.1 CSD04 (clause 9.1.18, test 6.1.66), a converter from CSAF 2.0 would replace that date in 12,765 of 40,882
@@ -37,7 +48,7 @@ quick fix can move a document from one year folder to another, and advises issui
 reflects the facts. The committee's comment resolution log lists "CB = Christian Bucher" and marks the comment
 "Completed".
 
-## What I found
+### What I found
 
 The [comment](./delivered/csaf-comment-csd04.md) reports, for 40,882 CSAF 2.0 documents from 50 publishers taken from
 the CIRCL vulnerability-lookup dumps of 4 October 2026 (excluding Red Hat and SUSE):
@@ -53,7 +64,7 @@ The comment asks the committee:
 > During the parallel distribution described in 7.4, the same document would then sit in two different year folders.
 > Is that intended? If so, would it help if the converter's warning also mentioned the year change?
 
-## What I delivered
+### What I delivered
 
 The public comment with the counts, a worked example and the question, together with an offer to share the
 per-document list and the counting script. In [`delivered/`](./delivered/):
@@ -64,7 +75,7 @@ per-document list and the counting script. In [`delivered/`](./delivered/):
 | [`count_6_1_66.py`](./delivered/count_6_1_66.py) | Counting script that reproduces every number in the comment from the public CIRCL dumps |
 | [`input-files.sha256`](./delivered/input-files.sha256) | SHA-256 of the 50 input files |
 
-## What changed
+### What changed
 
 - **Resolution merged, 9 November 2026.** [Pull request #1739](https://github.com/oasis-tcs/csaf/pull/1739),
   "Comment Resolution CSD04PR: #1724", was merged into the branch `editor-revision-2026-11-09` (merge commit
@@ -127,7 +138,7 @@ per-document list and the counting script. In [`delivered/`](./delivered/):
   record the discussion of a review comment on the converter's treatment of `initial_release_date`; TC members were to
   prepare their positions for 9 November.
 
-## Where my name appears
+### Where my name appears
 
 1. **Issue #1724** in the CSAF TC's repository, opened 2026-10-28
    ([link](https://github.com/oasis-tcs/csaf/issues/1724)), first sentence:
@@ -158,7 +169,7 @@ per-document list and the counting script. In [`delivered/`](./delivered/):
 
 My own comment in the `csaf-comment` thread (item 2) is signed with my name.
 
-## Timeline
+### Timeline
 
 | Date | Event |
 |---|---|
@@ -177,14 +188,14 @@ My own comment in the `csaf-comment` thread (item 2) is signed with my name.
 | 2026-11-18 | Minutes of the 9 November meeting merged into `master` (pull request #1756, merge commit `e8fdccc`). |
 | 2026-11-19 | CSAF 2.1 CS01 published on docs.oasis-open.org, with the note in 6.1.66, 9.1.5 and 9.1.18. |
 
-## Status
+### Status
 
 **Resolved, published in CSAF 2.1 CS01.** The resolution (pull request #1739) is merged into the editor revision and,
 with pull request #1747, into `master`; the committee accepted it as comment resolution on 9 November 2026 (minutes in
 issue #1743); the committee's comment resolution log marks item 4 "Completed"; issue #1724 is closed as completed.
 CS01 was approved by ballot on 18 November 2026 and published on 19 November 2026.
 
-## How to verify
+### How to verify
 
 1. Open the [comment thread](https://groups.oasis-open.org/discussion/csd04-6-1-66-9-1-18-converted-documents-can-change-their-year-folder-requirement-11-1):
    the comment, the reply and its signature.
@@ -215,8 +226,94 @@ CS01 was approved by ballot on 18 November 2026 and published on 19 November 202
     [file at commit `694df97`](https://github.com/oasis-tcs/csaf/blob/694df97606c36576920e08964a0a1ae1248e6aa3/meeting_minutes/2026/2026-10-28.md),
     section "CSAF 2.1 CSD04 Public Review".
 
-Related: [1. CIRCL](../01-circl-vulntrain/README.md), whose Vulnerability-Lookup dumps provided the documents.
+## Part 2: csaf-validator-lib, November and December 2026
+
+[What I delivered](./delivered/README.md#2-november-2026-pull-request-914) · [Where my name appears](#where-my-name-appears-1) · [How to verify](#how-to-verify-1)
+
+### Summary
+
+Pull request #914 to csaf-validator-lib replaces repeated searches in tests 6.2.1 and 6.2.3 with indexed lookups and
+adds unit tests for both. The maintainers merged its four commits into `main` on 2 December 2026 and released them in
+version 3.0.5 the same day.
+
+### What I found
+
+- Test 6.2.1 checked for every product ID whether the document references it, and each check searched the document's
+  references again.
+- Test 6.2.3 searched all scores of a vulnerability again for every affected product.
+
+The pull request description lists timings before and after the change.
+
+### What I delivered
+
+[Pull request #914](https://github.com/secvisogram/csaf-validator-lib/pull/914), opened on 26 November 2026 with three
+commits; the fourth followed the review:
+
+| Commit | Message |
+|---|---|
+| [`1f471e0`](https://github.com/secvisogram/csaf-validator-lib/commit/1f471e0edbcac5f60328a58c091ee8e60eb97f37) | "test: add unit tests for optional tests 6.2.1 and 6.2.3" |
+| [`c572963`](https://github.com/secvisogram/csaf-validator-lib/commit/c572963cff1392e3556faf3e52cc41f4f8858b02) | "perf: use indexed lookups in optional test 6.2.1" |
+| [`77cd784`](https://github.com/secvisogram/csaf-validator-lib/commit/77cd784ae06954f6adb37b20df5bf5d8877d2372) | "perf: use indexed lookups in tests 6.2.3 (CSAF 2.0 and 2.1)" |
+| [`84f6faf`](https://github.com/secvisogram/csaf-validator-lib/commit/84f6faf406a648f9af9d2581c7dee83a4415b5da) | "refactor: rename createIsReferenced to indexProductReferences" (after review) |
+
+The commits are in the maintainers' repository and are not copied here.
+
+### What changed
+
+- **Reviewed:** "one small nit but LGTM otherwise" (30 November 2026); approved on 1 December 2026.
+- **Merged into `main`, 2 December 2026:** merge commit
+  [`344d7b7`](https://github.com/secvisogram/csaf-validator-lib/commit/344d7b735b2b16233a89a485207a61d0741c44b1).
+- **Released in version 3.0.5, 2 December 2026:** the tag
+  [`v3.0.5`](https://github.com/secvisogram/csaf-validator-lib/releases/tag/v3.0.5) contains the merge commit, and the
+  [npm package 3.0.5](https://www.npmjs.com/package/@secvisogram/csaf-validator-lib/v/3.0.5), published the same day,
+  contains the new lookup (`indexProductReferences` in `lib/optionalTests/optionalTest_6_2_1.js`).
+
+### Where my name appears
+
+- **Commits:** the four commits carry my name as author and committer ("Christian Bucher"). The
+  [commit list](https://github.com/secvisogram/csaf-validator-lib/commits?author=christian140903-sudoo) shows them
+  under my GitHub account `christian140903-sudoo` (display name "Christian Bucher"), from which I opened the pull
+  request.
+- **Release notes of version 3.0.5**
+  ([release v3.0.5](https://github.com/secvisogram/csaf-validator-lib/releases/tag/v3.0.5)), 2026-12-02: they list the
+  pull request and, under "New Contributors", that account.
+
+No public text by the maintainers names me; my name is in the commits themselves.
+
+### Timeline
+
+| Date | Event |
+|---|---|
+| 2026-11-26 | Pull request #914 opened. |
+| 2026-11-27 | First reply on the pull request: "Thanks for the detailed explanation and the PR! We'll take a closer look at the changes and review them as soon as possible." |
+| 2026-11-30 | Review: "one small nit but LGTM otherwise"; the rename `84f6faf` follows it. |
+| 2026-12-01 | Pull request approved. |
+| 2026-12-02 | Merged into `main` (`344d7b7`); version 3.0.5 released (tag `v3.0.5`, npm). |
+
+### Status
+
+**Accepted and released.** Four commits merged into `main` (pull request #914) and released in version 3.0.5
+(2 December 2026).
+
+### How to verify
+
+1. **Pull request:** open [pull request #914](https://github.com/secvisogram/csaf-validator-lib/pull/914): merged into
+   `secvisogram:main` on 2 December 2026, four commits, the reviews.
+2. **Commits and authorship:** the
+   [commit list](https://github.com/secvisogram/csaf-validator-lib/commits?author=christian140903-sudoo) shows the four
+   commits. In a clone of the repository (`git clone https://github.com/secvisogram/csaf-validator-lib`),
+   `git log -1 --format='%an | %cn' 1f471e0` prints `Christian Bucher | Christian Bucher` (likewise for `c572963`,
+   `77cd784` and `84f6faf`).
+3. **Merge and release:** in the same clone, `git merge-base --is-ancestor 344d7b7 main && echo yes` and
+   `git merge-base --is-ancestor 344d7b7 v3.0.5 && echo yes` both print `yes`; the
+   [release notes of v3.0.5](https://github.com/secvisogram/csaf-validator-lib/releases/tag/v3.0.5) list the pull
+   request.
+4. **npm package:** `npm view @secvisogram/csaf-validator-lib@3.0.5 gitHead` prints
+   `343763efa6b0be60d1a16a2a642743bcb7a637e2`, the commit of tag `v3.0.5`.
+
+Related: [1. CIRCL](../01-circl-vulntrain/README.md), whose Vulnerability-Lookup dumps provided the documents counted in
+part 1.
 
 ---
 
-Last checked: 21 November 2026 · [← Back to overview](../README.md)
+Last checked: 4 December 2026 · [← Back to overview](../README.md)

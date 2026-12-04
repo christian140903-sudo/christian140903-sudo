@@ -108,4 +108,4 @@ All three commits are also in one git mailbox,
 
 ---
 
-Last checked: 21 November 2026 (AIT's website: 3 November 2026) · [← Back to overview](../README.md)
+Last checked: 4 December 2026 (AIT's website: 3 November 2026) · [← Back to overview](../README.md)

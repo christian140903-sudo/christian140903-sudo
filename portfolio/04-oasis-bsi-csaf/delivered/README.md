@@ -1,6 +1,12 @@
-# Delivered to the OASIS CSAF TC: review comment and counting script
+# Delivered to the OASIS CSAF TC and to BSI's csaf-validator-lib
 
 [← OASIS/BSI details](../README.md) · [← Overview](../../README.md)
+
+Two deliveries, one per contribution: a review comment with a counting script
+([details below](#1-october-2026-review-comment-and-counting-script)), and pull request #914 to csaf-validator-lib
+([details below](#2-november-2026-pull-request-914)).
+
+## 1. October 2026: review comment and counting script
 
 **Delivered:** a public review comment on CSAF 2.1 Committee Specification Draft 04, posted on the OASIS `csaf-comment`
 list in October 2026.
@@ -32,3 +38,11 @@ The output ends with the key numbers of the comment: 40,882 documents, 50 dump f
 
 The script's docstring also mentions `README-EN.md` and the per-document list `documents_6_1_66.csv` (40,882 rows):
 they are not reproduced here; the `--csv` option above recreates the list from the dumps.
+
+## 2. November 2026: pull request #914
+
+**Delivered:** [pull request #914](https://github.com/secvisogram/csaf-validator-lib/pull/914) to BSI's csaf-validator-lib,
+opened on 26 November 2026 with three commits; a fourth followed the review.
+**Public today:** merged into `main` on 2 December 2026 and released in version 3.0.5
+([details](../README.md#part-2-csaf-validator-lib-november-and-december-2026)). The commits are in the maintainers'
+repository and are not copied here.
